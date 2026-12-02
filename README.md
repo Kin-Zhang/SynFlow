@@ -169,11 +169,13 @@ python eval.py checkpoint=${path_to_pretrained_weights} dataset_path=${demo_data
 If you use this dataset or find our work helpful, please cite our papers, more bib on [OpenSceneFlow-Cite](https://github.com/KTH-RPL/OpenSceneFlow#cite-us).
 
 ```
-@article{zhang2026synflow,
-  author    = {Zhang, Qingwen and Zhu, Xiaomeng and Jiang, Chenhan and Jensfelt, Patric},
-  title     = {{SynFlow}: Scaling Up LiDAR Scene Flow Estimation with Synthetic Data},
-  journal   = {arXiv preprint arXiv:2604.09411},
-  year      = {2026},
+@inproceedings{zhang2026synflow,
+  title = {{SynFlow}: Scaling Up LiDAR Scene Flow Estimation with Synthetic Data},
+  author = {Zhang, Qingwen and Zhu, Xiaomeng and Jiang, Chenhan and Jensfelt, Patric},
+  year = {2026},
+  booktitle = {European Conference on Computer Vision (ECCV)},
+  pages = {151--168},
+  doi = {10.1007/978-3-032-37383-0_9}
 }
 @inproceedings{zhang2025deltaflow,
   title={{DeltaFlow}: An Efficient Multi-frame Scene Flow Estimation Method},
